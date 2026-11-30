@@ -28,7 +28,7 @@ developed by [Matthias Sala][ms] and draws inspiration from
 different views (with differing map contents), [includes a game](http://isoswiss.sala.ch/?region=zurich&skin=raw&lat=47.37599&lon=8.53216&zoom=4) 
 and offers various drawing styles the user can choose from.
 
-[![Isoswiss](Isoswiss.jpg "Isoswiss")](http://isoswiss.sala.ch/?region=zurich&lat=47.38424&lon=8.55122&zoom=3)
+[![Isoswiss](isoswiss.jpg "Isoswiss")](http://isoswiss.sala.ch/?region=zurich&lat=47.38424&lon=8.55122&zoom=3)
 
 These and similar apps are an affordance of agentic coding, I think. (Another 
 app I've seen is currently offline again, already – maybe a side-effect of 
