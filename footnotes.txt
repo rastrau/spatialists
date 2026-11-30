@@ -109,6 +109,7 @@
 [^ip-geolocation]: IP geolocation is the practice of estimating a device's approximate location from its IP (Internet Protocol) address, typically by looking it up in a database that maps IP address ranges to locations.
 [^isea]: ISEA grids use cells that are regular polygons on the surface of an icosahedron, which are then inversely projected using the Icosahedral Snyder Equal Area (ISEA) map projection to form equal area cells on the sphere.
 [^iso-a3]: ISO 3166-1 alpha-3 country codes. For example, `CHE` for Switzerland, `FRA` for France, `GBR` for the United Kingdom.
+[^isomap]: Short for "isometric map": a map drawn in isometric projection, a type of parallel projection in which the three spatial axes appear equally foreshortened and at 120° to each other. This gives a pseudo-3D bird's-eye view without perspective distortion, so buildings and other objects are drawn at the same scale no matter how far away they are.
 [^iterm2]: A popular terminal app on Mac OS.
 [^jedsundwall's]: In the past, Jed Sundwall led the [Amazon Web Services (AWS) Open Data Program](https://aws.amazon.com/opendata/). Currently, he serves as Executive Director of [Radiant Earth](https://radiant.earth/about/).
 [^josis]: JOSIS, the Journal of Spatial Information Science, is an open-access research journal dedicated to geoinformation science. Articles in JOSIS are licensed under a Creative Commons Attribution 3.0 (CC-BY) License.
