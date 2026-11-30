@@ -1,0 +1,51 @@
+---
+title: "Isomaps"
+author:
+  - name: "Ralph Straumann"
+    url: "https://ralphstraumann.ch"
+date: "2026-11-30T19:31:44+01:00"
+image: "basel-isometrisch-1500x1000.jpg"
+description: "Isometric maps of #Basel by Alejandro Garcia and of #Switzerland by Matthias Sala turn #OpenData into charming pseudo-#3D worlds drawn using several artistic styles. They show how #AI and #AgenticCoding open up unusual, decidedly unofficial perspectives on spatial data."
+---
+
+Two interesting isomaps[^isomap] came across my desk^[That is, passed through my feeds.]: 
+
+[Basel, isometrisch][bs] is, as the name implies, centered on the city of Basel. 
+Developed by [Alejandro Garcia][ag], this map combines [mostly cantonal data and 
+swisstopo data][bsdata]. Qwen-Image-2.1-Turbo and GPT Image 2.6 were used in 
+conjunction to create the drawings that make up the map. The method was inspired 
+by the one used for [tiny.london](https://tiny.london) as described in [an 
+article by Boris Starkov][article]. This and some more information on 
+functionality of the map is described in detail 
+[here](https://basel.isomap.app/info/).
+
+[![Basel, isometrisch](basel-isometrisch.jpg "Basel, isometrisch")][bs]
+
+[Isoswiss](http://isoswiss.sala.ch/?region=zurich&lat=47.38424&lon=8.55122&zoom=3) 
+([announcement here][an]) is a second example. As the name implies, this covers Switzerland. This map was 
+developed by [Matthias Sala][ms] and draws inspiration from 
+[isometric.nyc](https://isometric.nyc/), among others. The map has several 
+different views (with differing map contents), [includes a game](http://isoswiss.sala.ch/?region=zurich&skin=raw&lat=47.37599&lon=8.53216&zoom=4) 
+and offers various drawing styles the user can choose from.
+
+[![Isoswiss](Isoswiss.jpg "Isoswiss")](http://isoswiss.sala.ch/?region=zurich&lat=47.38424&lon=8.55122&zoom=3)
+
+These and similar apps are an affordance of agentic coding, I think. (Another 
+app I've seen is currently offline again, already – maybe a side-effect of 
+this.) What I find interesting about these: They offer a new and some ways 
+unusual perspective on spatial data and how it may be visualised and used, for 
+example, integrated with other data (e.g., real-time data). 
+
+In many respects, this is a perspective that quite strongly contrasts with that 
+of official geoinformation apps. Not everything seems strictly "sensible" to me 
+(likely, it also doesn't aim to be), but it is interesting nonetheless.
+
+
+[bs]: https://basel.isomap.app/#e=2611571&n=1267612&z=0.167&a=0
+[ag]: https://basel.isomap.app/info/#macher
+[bsdata]: https://basel.isomap.app/info/credits
+[article]: https://tiny.london/how/ 
+[ms]: https://www.linkedin.com/in/salam/
+[an]: https://www.linkedin.com/posts/salam_opendata-switzerland-basel-ugcPost-7531629531720433664-orH9
+
+[^isomap]: Short for "isometric map": a map drawn in isometric projection, a type of parallel projection in which the three spatial axes appear equally foreshortened and at 120° to each other. This gives a pseudo-3D bird's-eye view without perspective distortion, so buildings and other objects are drawn at the same scale no matter how far away they are.
