@@ -19,5 +19,4 @@ By submitting material you confirm that:
 contribution is public and that a record of the contribution including all 
 personal information you submit with it is maintained indefinitely and may 
 be redistributed consistent with this project and the license(s) involved.
-
-[Reach out](mailto:mail@ralphstraumann.ch) with any questions.
+- You have not fully automated the writing and submission process using AI.

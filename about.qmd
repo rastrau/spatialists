@@ -19,5 +19,5 @@ To who does 'I' refer, above? For now, this is mainly run by
 responsible for each post is indicated in the byline above the post and also 
 on the main page.
 
-[Reach out](mailto:mail@spatialists.ch) with questions, feedback, ideas or 
-if you'd like to contribute.
+[Reach out](mailto:mail@spatialists.ch) with questions or feedback. Do not 
+reach out using an AI agent.
