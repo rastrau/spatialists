@@ -1,0 +1,31 @@
+---
+title: "Geospatial, remote sensing, and AI in 2026 and 2027"
+author:
+  - name: "Ralph Straumann"
+    url: "https://ralphstraumann.ch"
+date: "2026-12-30T11:50:27+01:00"
+image: "smithsonian-PK4OLibDEaU-unsplash.jpg"
+description: "Robin Cole looks back on 2026 in #AI and #SatelliteImagery, from #foundationModels and #embeddings to the way coding agents are changing how we collaborate on software. Five predictions for 2027 round off the review and offer plenty to reflect on for anyone working in #RemoteSensing."
+---
+
+If you are interested in geospatial and especially remote sensing topics, you 
+might want to check out the article *[2026 in review – AI and satellite 
+imagery][article]* by [Robin Cole][robin], Senior Machine Learning Research 
+Engineer at EarthDaily. 
+
+Among other things, the article covers geospatial foundation models[^gfm], 
+satellite embeddings[^earth-embedding] and custom embeddings, code generation 
+and its impact on collaboration in the software domain, and use of AI in 
+research.
+
+Robin finishes with five predictions for 2027, which are worth reflecting on.
+
+[article]: https://www.satellite-image-deep-learning.com/p/2026-in-review-ai-and-satellite-imagery
+[robin]: https://www.linkedin.com/in/robmarkcole/
+
+[^gfm]: Geospatial foundation models are large AI models pre-trained on vast 
+amounts of Earth observation and other geospatial data, which can then be 
+adapted to many downstream tasks.
+[^earth-embedding]: A geospatial embedding is a compact, high-dimensional vector 
+representation of a geospatial location, scene, or feature, learned so that 
+similar places or patterns end up close together in vector space.
