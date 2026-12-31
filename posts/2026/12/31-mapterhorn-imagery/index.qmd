@@ -1,0 +1,39 @@
+---
+title: "Mapterhorn imagery"
+author:
+  - name: "Ralph Straumann"
+    url: "https://ralphstraumann.ch"
+date: "2026-12-31T16:56:07+01:00"
+image: "mapterhorn.png"
+description: "#Mapterhorn is branching out from terrain into imagery: its brand-new, very early release serves global #Sentinel2 tiles at 10 m resolution and #SWISSIMAGE at a crisp 10 cm for Switzerland as #PMTiles. The code behind the project is #openSource. And more countries are in line for higher-resolution coverage next."
+---
+
+Currently at v. 0.0.1 (that is, very early stage), the Mapterhorn project now 
+offers global coverage imagery tiles made from Copernicus Sentinel-2 at 10 m 
+spatial resolution as the default source. For Switzerland, 
+swisstopo's[^swisstopo] SWISSIMAGE data is used at 10 cm spatial resolution. 
+This is in addition, of course, to the existing elevation tiles that are already 
+available from Mapterhorn (as reported [here][elev]). You can check out the 
+image tile quality in the [Mapterhorn viewer][viewer].
+
+![](mapterhorn.png)
+
+According to the [discussion of the announcement post][post], the project will 
+add high(er) resolution imagery also for Austria, Belgium, Cyprus, Czech 
+Republic, Denmark, Estonia, Finland, France, Germany, Latvia, Portugal, Spain, 
+and The Netherlands.
+
+The imagery is distributed as lossy 512 pixel-wide webp images from 
+PMTiles[^pmtiles] files. The data can be [downloaded][download] and the website 
+also offers an [FAQ][faq]. The code behind the project is [open source][repo] 
+under the BSD-3-Clause license. 
+
+[elev]: https://spatialists.ch/posts/2025/09/02-mapterhorn-terrain-tiles/
+[viewer]: https://mapterhorn.com/viewer?layer=imagery
+[download]: https://mapterhorn.com/data-access/
+[repo]: https://github.com/mapterhorn/mapterhorn/tree/main/imagery
+[faq]: https://mapterhorn.com/faq/
+[post]: https://www.linkedin.com/posts/mapterhorn-imagery-v001-was-just-released-share-7538976809946644480-jMhv
+
+[^swisstopo]: The Federal Office of Topography of Switzerland.
+[^pmtiles]: [PMTiles](https://docs.protomaps.com/pmtiles/) is an open, single-file archive format for map tile pyramids, designed to be read directly from object storage via HTTP range requests, without a tile server.
